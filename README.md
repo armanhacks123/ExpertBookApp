@@ -100,3 +100,16 @@ To learn more about React Native, take a look at the following resources:
 # ExpertBookApp
 A real-time expert session booking system built using React Native and Node.js with MongoDB and Socket.io.
 >>>>>>> aa9cdb9522a5d4f7e1dcdfeeab780a0311d8ae6f
+Screenshots:
+>>>>>>><p align="center">
+  <img src="https://github.com/user-attachments/assets/ca76eeb6-f013-494c-b6f4-f3eb4fc65337" width="220" />
+  <img src="https://github.com/user-attachments/assets/0e136453-3bd7-45b7-8fc6-daeb2851c9e2" width="220" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/23a798f0-4553-4035-ae46-c55c01b255d3" width="220" />
+  <img src="https://github.com/user-attachments/assets/60041c7c-fa82-4b2b-8c6f-e7a11c7b036a" width="220" />
+</p>
+
+
+
